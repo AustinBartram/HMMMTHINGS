@@ -1,1 +1,22 @@
-Here are some motors I am going to buy
+This is a general shopping list that goes over every type of project and fun stuff.
+
+##################################
+######### Home Ec. Proj. #########
+################################## 
+
+
+##################################
+######### Brushless Motor ########
+##################################
+
+* D4215 Brushless DC Motor: FLASH HOBBY D4215 brushless Motor 650KV 2.3kg Thrust 3-6s mutirotor Motor for RC multirotor multicopter FPV
+@ https://www.amazon.com/FLASH-HOBBY-brushless-multirotor-multicopter/dp/B08LN1MJ7X/ref=sr_1_58?dib=eyJ2IjoiMSJ9.J9Nk2Qn515dvIcZNiC_itR6fdvpJiQ5wKXR9EK3_r3dp_Zh1ir7ts51KX7PjjCM3RwkvTVj89uLA6HGXjvNeXXfklHJlEQImpjh_9Nn_Kc4.SLzFMo9hiDT9mMqXx4bQkEyzQS5YlYS6fm8-pNVk__c&dib_tag=se&keywords=brushless+dc+motor+rc&qid=1775067402&sr=8-58&xpid=KYXlJ1WDDKAmA
+
+*Controller for D4215: Hobbywing Skywalker 80A V2 ESC Electric Speed Controller for Fixed-Wing Aircraft
+@ https://www.amazon.com/Hobbywing-Skywalker-Electric-Controller-Fixed-Wing/dp/B0DQD6FFLV/ref=sr_1_1?crid=17RCFT8GNZJZA&dib=eyJ2IjoiMSJ9.uytIT-2sbZeHGMISbzy7wLSR8uCKh6tWpxoNYNUPi0J96q1IP7RC1R-KYnQm1NLrYFzDAn1rFtSyxrDzuEEFRHsYoByWib1j1uXqg9YMX-N0-Wy0KjyfGPAu0Ezgjqw6.nagLZHh-l7YdMkQlfe8PuxvvLPYGF4AcyFbTtGZSGw8&dib_tag=se&keywords=skywalker+80A+3-6s&qid=1775068235&sprefix=skywalker+80a+3-6s%2Caps%2C189&sr=8-1 
+
+*Lipo Battery:Liperior 4000mAh 4S 30C 14.8V Lipo Battery With XT60 Plug
+@https://rcbattery.com/liperior-4000mah-4s-30c-14-8v-lipo-battery-with-xt60-plug.html?utm_source=chatgpt.com
+
+*LipoBattery Charger: 80W Fast Digital Balance Charger for iMAX B6 AC LCD RC LiPo LiFe NiCD Battery 
+@https://www.walmart.com/ip/80W-Fast-Digital-Balance-Charger-for-iMAX-B6-AC-LCD-RC-LiPo-LiFe-NiCD-Battery/15881411055?wmlspartner=wlpa&selectedSellerId=101239265&utm_source=chatgpt.com
